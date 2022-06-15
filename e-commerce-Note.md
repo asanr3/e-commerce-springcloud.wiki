@@ -1,4 +1,3 @@
-**网上学习的课程做的笔记**
 # 一些中间件的启动命令（Windows环境）
 
 1. **启动 `ZK` 和 `kafka server` 即可（使用默认配置）**
@@ -2453,4 +2452,6 @@ update product set name = 'GTS' where name = 'TXC'
 ​	但是如果直接引入的是`common`，而没有引入`mvc-config`工程，**那么它就不一定是一个`web`工程，这就是两者的区别**；要让我们的工程可变性、应用性比较强，比如说：`Getway`网关，`getway`它是基于`WebFlux`实现，不能够有`Tomcat`或者`filterweb`相关的依赖代码。如果将`common`和`mvc-config`定义为一个工程，那么`getway`就不能在使用该模块了，为了实现解耦、通用隔离所以将`common`和`mvc-config`进行分开定义
 
 
+
+**网上学习的课程做的笔记**
 
